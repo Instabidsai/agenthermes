@@ -572,28 +572,6 @@ export default function ComparePage() {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
           {[
             {
-              title: 'Supabase vs Firebase',
-              href: '/compare/supabase-vs-firebase',
-              desc: 'Our #1 scorer (69 Silver) vs Google\'s BaaS. Which database platform is more agent-operable?',
-              scoreA: 69,
-              scoreB: 51,
-              labelA: 'Supabase',
-              labelB: 'Firebase',
-              colorA: 'text-emerald-400',
-              colorB: 'text-amber-400',
-            },
-            {
-              title: 'GitHub vs GitLab',
-              href: '/compare/github-vs-gitlab',
-              desc: 'MCP server, Copilot, Actions — which dev platform is more agent-ready?',
-              scoreA: 62,
-              scoreB: 54,
-              labelA: 'GitHub',
-              labelB: 'GitLab',
-              colorA: 'text-blue-400',
-              colorB: 'text-orange-400',
-            },
-            {
               title: 'Stripe vs OpenAI',
               href: '/compare/stripe-vs-openai',
               desc: 'Payment platform vs AI platform — who is more agent-ready?',
@@ -603,28 +581,6 @@ export default function ComparePage() {
               labelB: 'OpenAI',
               colorA: 'text-blue-400',
               colorB: 'text-violet-400',
-            },
-            {
-              title: 'Shopify vs WooCommerce',
-              href: '/compare/shopify-vs-woocommerce',
-              desc: 'Hosted vs self-hosted e-commerce for agent readiness.',
-              scoreA: 50,
-              scoreB: 38,
-              labelA: 'Shopify',
-              labelB: 'WooCommerce',
-              colorA: 'text-green-400',
-              colorB: 'text-purple-400',
-            },
-            {
-              title: 'Slack vs Discord',
-              href: '/compare/slack-vs-discord',
-              desc: 'Enterprise vs community — which bot ecosystem is agent-native?',
-              scoreA: 64,
-              scoreB: 52,
-              labelA: 'Slack',
-              labelB: 'Discord',
-              colorA: 'text-pink-400',
-              colorB: 'text-indigo-400',
             },
           ].map((c) => {
             const scoreBadgeColor = (score: number) => {
