@@ -40,8 +40,6 @@ export async function GET() {
   // Comparison pages
   const comparePages = [
     { loc: '/compare/stripe-vs-openai', priority: '0.7', changefreq: 'weekly' },
-    { loc: '/compare/shopify-vs-woocommerce', priority: '0.7', changefreq: 'weekly' },
-    { loc: '/compare/slack-vs-discord', priority: '0.7', changefreq: 'weekly' },
   ]
 
   // Report pages
