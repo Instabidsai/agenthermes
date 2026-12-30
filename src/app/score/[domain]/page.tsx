@@ -1,3 +1,4 @@
+import noindexDomains from './noindex.json'
 import { notFound } from 'next/navigation'
 import type { Metadata } from 'next'
 import Link from 'next/link'
@@ -241,6 +242,7 @@ export async function generateMetadata({
       : 'Not Yet Scored'
 
   return {
+    ...(noindexDomains.includes(encodeURIComponent(domain)) ? { robots: { index: false } } : {}),
     title: `${displayName} Agent Readiness Score | AgentHermes`,
     description: `${displayName} has an Agent Readiness Score of ${scoreText}. See the full breakdown across 9 dimensions of AI agent compatibility.`,
     openGraph: {
